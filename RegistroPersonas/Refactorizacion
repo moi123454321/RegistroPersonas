@@ -36,7 +36,7 @@ namespace RegistroPersonas
             }
         }
 
-        // ✅ FUNCIÓN 1
+        // Función 1 
         static int PedirCantidad()
         {
             int cantidad;
@@ -51,7 +51,7 @@ namespace RegistroPersonas
             }
         }
 
-        // ✅ FUNCIÓN 2
+        // Funcion 2 
         static List<Persona> RegistrarPersonas(int cantidad)
         {
             List<Persona> personas = new List<Persona>();
@@ -79,7 +79,7 @@ namespace RegistroPersonas
             return personas;
         }
 
-        // ✅ FUNCIÓN 3 (Clasifica)
+        // Función 3 
         static List<Persona> ClasificarPersonas(List<Persona> personas, bool mayores)
         {
             List<Persona> resultado = new List<Persona>();
@@ -95,7 +95,7 @@ namespace RegistroPersonas
             return resultado;
         }
 
-        // ✅ PROCEDIMIENTO (void)
+        // Procedimiento (void)
         static void MostrarLista(List<Persona> lista)
         {
             foreach (var p in lista)
